@@ -47,7 +47,7 @@ The global Integrated Cloud ERP, HCM, and CX enterprise software market is estim
 
 ## 🛠️ Open-Source GitHub Projects
 
-*(Sorted by GitHub stars descending)*
+*(Sorted by GitHub_Stars descending)*
 
 - **[Twenty (`twentyhq/twenty`)](https://github.com/twentyhq/twenty)** [![GitHub Repo stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
   GPL-3.0 modern open-source CRM and customer data platform built with TypeScript, React, and NestJS, offering customizable objects, pipelines, and workflow automation.
